@@ -1,0 +1,5 @@
+word=input("")
+word=word.split(", ")
+word.sort()
+print(word)
+print(tuple(word))

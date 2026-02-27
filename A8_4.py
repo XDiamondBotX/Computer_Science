@@ -1,0 +1,5 @@
+user=str(input("Enter Username:"))
+age=int(input("Enter Age:"))
+word=str(input("Enter Password:"))
+T=(user, age, word)
+print("User Info:", T)

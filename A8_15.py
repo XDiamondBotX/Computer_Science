@@ -1,0 +1,16 @@
+D={
+    "H":1,
+    "He":2,
+    "Li":4
+}
+print(D["H"])
+print(D["He"])
+D.update({"Li":3})
+print(D["Li"])
+D.update({
+    "Be":4,
+    "B":5
+})
+print(dict(D))
+D.clear()
+print(dict(D))
